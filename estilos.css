@@ -1,0 +1,150 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, green, white, red);
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  color: darkgreen;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.tarjeta-materia {
+  background: white;
+  border-radius: 12px;
+  width: 300px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: max-height 0.5s ease, transform 0.3s, padding 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+  max-height: 60px;
+  padding: 20px 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.tarjeta-materia.activo {
+  max-height: 400px;
+  transform: scale(1.05);
+}
+
+.contenido-tarjeta {
+  display: none;
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.tarjeta-materia.activo .contenido-tarjeta {
+  display: block;
+}
+    .faq {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.9);
+      border-radius: 12px;
+    }
+
+    .pregunta {
+      margin-bottom: 20px;
+      border-left: 4px solid darkgreen;
+      padding-left: 10px;
+    }
+
+    .pregunta h3 {
+      color: darkgreen;
+      cursor: pointer;
+      margin-bottom: 5px;
+    }
+
+    .respuesta {
+      display: none;
+      padding-left: 15px;
+      font-size: 15px;
+      line-height: 1.4;
+      color: #222;
+    }
+
+    .pregunta.activo .respuesta {
+      display: block;
+    }
+
+    .pregunta h3:hover {
+      color: green;
+      text-decoration: underline;
+    }
+    .aulas {
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.aula {
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.encabezado {
+  background: darkgreen;
+  color: white;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contenido {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+  background: #f9f9f9;
+  padding: 0 15px;
+}
+
+.contenido img {
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.aula.activa .contenido {
+  max-height: 1000px;
+  padding: 15px;
+}
